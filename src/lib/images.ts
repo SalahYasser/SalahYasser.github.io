@@ -19,6 +19,8 @@ export const shotSizes = {
   caseHero: gallery,
   /** [slug].astro .gallery li: clamp(12rem, 22vw, 16rem) */
   gallery,
+  /** ScreenshotStrip.astro .tablet li: 18rem on phones, up to 30rem on desktop. */
+  tabletGallery: '(max-width: 640px) 82vw, (max-width: 1200px) 40vw, 30rem',
 };
 
 /** srcset for a screenshot in /public, plus the largest available file (used by the lightbox). */

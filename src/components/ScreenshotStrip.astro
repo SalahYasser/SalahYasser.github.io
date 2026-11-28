@@ -1,0 +1,59 @@
+---
+import Icon from './Icon.astro';
+import { responsive, shotSizes } from '../lib/images';
+import type { Screenshot } from '../data/projects';
+
+interface Props {
+  screenshots: Screenshot[];
+  ariaLabel: string;
+  enlarge: (caption: string) => string;
+  device: 'phone' | 'tablet';
+  heading?: string;
+}
+const { screenshots, ariaLabel, enlarge, device, heading } = Astro.props;
+const tablet = device === 'tablet';
+---
+<div class="strip">
+  {heading && <h3 class="device-heading">{heading}</h3>}
+  <section class={`gallery ${device}`} aria-label={ariaLabel} tabindex="0">
+    <ul>
+      {screenshots.map((sh) => (
+        <li>
+          <figure>
+            <a class="shot zoom" href={responsive(sh.src).largest} aria-label={enlarge(sh.caption)}>
+              <img src={sh.src} srcset={responsive(sh.src).srcset} sizes={tablet ? shotSizes.tabletGallery : shotSizes.gallery}
+                alt={sh.alt} width={tablet ? 2064 : 1179} height={tablet ? 2752 : 2556} loading="lazy" decoding="async" />
+              <span class="zoom-ico" aria-hidden="true"><Icon name="expand" /></span>
+            </a>
+            <figcaption>{sh.caption}</figcaption>
+          </figure>
+        </li>
+      ))}
+    </ul>
+  </section>
+</div>
+
+<style>
+  .strip + .strip { margin-top: 2.5rem; }
+  .device-heading { margin: 0 max(1.25rem, calc((100vw - var(--max)) / 2)) .6rem;
+    color: var(--pa); font: 500 .9rem var(--font-mono); letter-spacing: .06em; }
+  .gallery { overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; padding-bottom: 1rem; }
+  .gallery:focus-visible { outline-offset: -2px; }
+  .gallery ul { list-style: none; margin: 0; display: flex; gap: 1.25rem;
+    padding: .5rem max(1.25rem, calc((100vw - var(--max)) / 2)); width: max-content; }
+  .gallery li { scroll-snap-align: center; width: clamp(12rem, 22vw, 16rem); }
+  .gallery.tablet li { width: clamp(18rem, 40vw, 30rem); }
+  .gallery.tablet .shot { aspect-ratio: 3 / 4; }
+  @media (max-width: 640px) { .gallery.tablet li { width: 82vw; } }
+  .gallery figure { margin: 0; display: grid; gap: .9rem; }
+  .zoom { display: block; position: relative; }
+  .zoom img { transition: transform .5s var(--ease); }
+  .zoom:hover img { transform: scale(1.03); }
+  @media (prefers-reduced-motion: reduce) { .zoom img { transition: none; } .zoom:hover img { transform: none; } }
+  .zoom-ico { position: absolute; right: .7rem; top: .7rem; width: 2.1rem; height: 2.1rem; display: grid; place-items: center;
+    border-radius: 50%; background: rgba(4,18,28,.72); color: var(--btn); border: 1px solid var(--btn-line);
+    opacity: 0; transition: opacity .25s; }
+  .zoom-ico :global(svg) { width: 1rem; height: 1rem; }
+  .zoom:hover .zoom-ico, .zoom:focus-visible .zoom-ico { opacity: 1; }
+  figcaption { font-size: .9rem; color: var(--muted); line-height: 1.45; }
+</style>

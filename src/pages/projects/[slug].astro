@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Icon from '../../components/Icon.astro';
 import FlowDiagram from '../../components/FlowDiagram.astro';
+import ScreenshotStrip from '../../components/ScreenshotStrip.astro';
 import { caseStudies, isPreview, projectLeadShots, type Project } from '../../data/projects';
 import { responsive, shotSizes } from '../../lib/images';
 import { content, fill, langFromPath, localePath, mailto } from '../../lib/i18n';
@@ -44,7 +45,7 @@ const appLd = {
   sameAs: p.links.map((l) => l.href),
   ...(p.links[0] ? { installUrl: p.links[0].href } : {}),
   ...(p.icon ? { image: abs(p.icon) } : {}),
-  screenshot: p.screenshots.map((sh) => abs(sh.src)),
+  screenshot: [...p.screenshots, ...(p.tabletScreenshots ?? [])].map((sh) => abs(sh.src)),
   [p.kind === 'Built at BDC' ? 'contributor' : 'author']: { '@type': 'Person', '@id': personId, name: site.name, url: home },
   ...(p.storePublisher ? { publisher: { '@type': 'Organization', name: p.storePublisher } } : {}),
 };
@@ -130,21 +131,16 @@ const breadcrumbLd = {
           <ul class="implemented">{s.implemented.map((x) => <li>{x}</li>)}</ul>
         </div>
       </div>
-      <section class="gallery" aria-label={fill(t.galleryAria, { project: p.title })} tabindex="0">
-        <ul>
-          {p.screenshots.map((sh, i) => (
-            <li>
-              <figure>
-                <a class="shot zoom" href={responsive(sh.src).largest} data-index={i} aria-label={fill(t.enlarge, { caption: sh.caption })}>
-                  <img src={sh.src} srcset={responsive(sh.src).srcset} sizes={shotSizes.gallery} alt={sh.alt} width="590" height="1280" loading="lazy" decoding="async" />
-                  <span class="zoom-ico" aria-hidden="true"><Icon name="expand" /></span>
-                </a>
-                <figcaption>{sh.caption}</figcaption>
-              </figure>
-            </li>
-          ))}
-        </ul>
-      </section>
+      <ScreenshotStrip screenshots={p.screenshots} device="phone"
+        heading={p.tabletScreenshots ? t.phoneScreenshotsHeading : undefined}
+        ariaLabel={p.tabletScreenshots
+          ? fill(t.deviceGalleryAria, { project: p.title, device: 'iPhone' })
+          : fill(t.galleryAria, { project: p.title })}
+        enlarge={(caption) => fill(t.enlarge, { caption })} />
+      {p.tabletScreenshots && <ScreenshotStrip screenshots={p.tabletScreenshots} device="tablet"
+        heading={t.tabletScreenshotsHeading}
+        ariaLabel={fill(t.deviceGalleryAria, { project: p.title, device: 'iPad' })}
+        enlarge={(caption) => fill(t.enlarge, { caption })} />}
       <p class="container src-note">{t.screenshotsNote}</p>
     </section>
 
@@ -279,19 +275,6 @@ const breadcrumbLd = {
   @media (min-width: 640px) { .implemented { grid-template-columns: 1fr 1fr; } }
   .implemented li { padding-left: 1.4rem; position: relative; }
   .implemented li::before { content: ''; position: absolute; left: 0; top: .55em; width: .55rem; height: .55rem; border-radius: 3px; background: var(--pa); opacity: .85; }
-  .gallery { overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; padding-bottom: 1rem; }
-  .gallery:focus-visible { outline-offset: -2px; }
-  .gallery ul { list-style: none; margin: 0; display: flex; gap: 1.25rem; padding: .5rem max(1.25rem, calc((100vw - var(--max)) / 2)); width: max-content; }
-  .gallery li { scroll-snap-align: center; width: clamp(12rem, 22vw, 16rem); }
-  .gallery figure { margin: 0; display: grid; gap: .9rem; }
-  .zoom { display: block; position: relative; }
-  .zoom img { transition: transform .5s var(--ease); }
-  .zoom:hover img { transform: scale(1.03); }
-  @media (prefers-reduced-motion: reduce) { .zoom img { transition: none; } .zoom:hover img { transform: none; } }
-  .zoom-ico { position: absolute; right: .7rem; top: .7rem; width: 2.1rem; height: 2.1rem; display: grid; place-items: center; border-radius: 50%; background: rgba(4,18,28,.72); color: var(--btn); border: 1px solid var(--btn-line); opacity: 0; transition: opacity .25s; }
-  .zoom-ico :global(svg) { width: 1rem; height: 1rem; }
-  .zoom:hover .zoom-ico, .zoom:focus-visible .zoom-ico { opacity: 1; }
-  figcaption { font-size: .9rem; color: var(--muted); line-height: 1.45; }
   .src-note { margin-top: .75rem; font-size: .8rem; color: var(--faint); font-family: var(--font-mono); }
 
   .next { padding-block: clamp(3rem, 7vw, 5rem); }

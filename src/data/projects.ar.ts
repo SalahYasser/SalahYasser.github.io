@@ -8,6 +8,7 @@ import { projects as projectsEn, type Project } from './projects';
 type Text = Partial<Pick<Project, 'title' | 'nativeTitle' | 'nativeLang' | 'kindLabel' | 'platform' | 'tagline' | 'summary' | 'role' | 'technologies' | 'status' | 'seoDescription' | 'ogImage' | 'diagram'>> & {
   links?: { label: string }[];
   screenshots?: { alt: string; caption: string }[];
+  tabletScreenshots?: { alt: string; caption: string }[];
   sections?: Omit<NonNullable<Project['sections']>, 'decisions'> & { decisions: { title: string; body: string }[] };
   /** Label only; the URL comes from projects.ts. */
   codeSample?: { label: string };
@@ -190,26 +191,27 @@ const ar: Record<string, Text> = {
       'صلاحيات حسب الدور',
     ],
     seoDescription: 'FLEXI: تطبيق Flutter للموارد البشرية لموظفي Fit4Less، بحضور يتحقق من الموقع وطلبات إجازة ورواتب. متاح على App Store وGoogle Play.',
-    ogImage: '/og/ar/flexi.png',
+    ogImage: '/og/ar/flexi-2026-11.png',
     status: 'متاح على App Store وGoogle Play',
     links: [
       { label: 'عرض على App Store' },
       { label: 'عرض على Google Play' },
     ],
     screenshots: [
-      {
-        alt: 'الشاشة الرئيسية لتطبيق FLEXI بالعربية مع بطاقة حضور اليوم واختصارات للسُّلف والإجازات والسجلات والرواتب.',
-        caption: 'الرئيسية: حضور اليوم ووصول سريع إلى كل خدمات الموارد البشرية.',
-      },
-      {
-        alt: 'شاشة الحضور مع زر التسجيل برمز QR وحالة الحضور والانصراف لليوم.',
-        caption: 'الحضور: التسجيل برمز QR مع حالة اليوم والسجل.',
-      },
-      {
-        alt: 'نموذج طلب إجازة يضم نوع الإجازة، وخيار الإجازة بالساعات، وتاريخَي البداية والنهاية، والسبب.',
-        caption: 'طلبات الإجازة، ومنها الأذونات بالساعات.',
-      },
-      { alt: 'قائمة السُّلف تعرض طلبًا بانتظار موافقة المدير.', caption: 'السُّلف مع الأقساط وحالة موافقة المدير.' },
+      { alt: 'واجهة الموظف في FLEXI على iPhone تعرض حضور اليوم واختصارات خدمات الموارد البشرية.', caption: 'واجهة الموظف: الحضور والخدمات في مكان واحد.' },
+      { alt: 'شاشة الحضور والانصراف في FLEXI على iPhone تعرض أزرار التسجيل وحالة اليوم.', caption: 'الحضور: سجّل دخولك وانصرافك وتابع حالة اليوم.' },
+      { alt: 'شاشة الإجازات في FLEXI على iPhone تعرض أرصدة الإجازات وحالة الطلبات.', caption: 'الإجازات: قدّم طلبك وتابع حالته.' },
+      { alt: 'شاشة الرواتب في FLEXI على iPhone تعرض إجمالي كشف الراتب وتفاصيله.', caption: 'الرواتب: كشوف الراتب والتفاصيل بوضوح.' },
+      { alt: 'واجهة المدير في FLEXI على iPhone تعرض حضور الفريق والطلبات المعلقة.', caption: 'واجهة المدير: نشاط الفريق والطلبات.' },
+      { alt: 'شاشة موافقات المدير في FLEXI على iPhone تعرض طلبات الفريق للمراجعة.', caption: 'الموافقات: راجع طلبات الفريق واتخذ إجراءً.' },
+    ],
+    tabletScreenshots: [
+      { alt: 'واجهة الموظف في FLEXI على iPad تعرض الحضور والخدمات بتخطيط مخصص للجهاز اللوحي.', caption: 'واجهة الموظف على iPad.' },
+      { alt: 'شاشة الحضور والانصراف في FLEXI على iPad تعرض أزرار التسجيل وحالة اليوم.', caption: 'الحضور على iPad.' },
+      { alt: 'شاشة الإجازات في FLEXI على iPad تعرض الأرصدة وحالة الطلبات.', caption: 'الإجازات على iPad.' },
+      { alt: 'شاشة الرواتب في FLEXI على iPad تعرض كشف الراتب وتفاصيله.', caption: 'الرواتب على iPad.' },
+      { alt: 'واجهة المدير في FLEXI على iPad تعرض حضور الفريق والطلبات.', caption: 'واجهة المدير على iPad.' },
+      { alt: 'شاشة الموافقات في FLEXI على iPad تعرض طلبات الفريق للمراجعة.', caption: 'الموافقات على iPad.' },
     ],
     sections: {
       product: 'يجمع FLEXI خدمات الموارد البشرية اليومية في تطبيق واحد لموظفي Fit4Less. يسجّل الموظفون الحضور والانصراف، ويمسحون رمز QR لإثبات الحضور، ويتابعون جداولهم ووردياتهم، ويطلبون الإجازات والأذونات والسُّلف، ويطّلعون على مستندات الرواتب. ويحصل المديرون على بيانات الموظفين وإجراءات الموافقة التي يسمح بها دورهم.',
@@ -343,12 +345,13 @@ const ar: Record<string, Text> = {
 function localize(p: Project): Project {
   const t = ar[p.slug];
   if (!t) throw new Error(`Missing Arabic text for project "${p.slug}"`);
-  const { links, screenshots, sections, codeSample, ...rest } = t;
+  const { links, screenshots, tabletScreenshots, sections, codeSample, ...rest } = t;
   return {
     ...p,
     ...rest,
     links: p.links.map((l, i) => ({ ...l, ...links?.[i] })),
     screenshots: p.screenshots.map((s, i) => ({ ...s, ...screenshots?.[i] })),
+    tabletScreenshots: p.tabletScreenshots?.map((s, i) => ({ ...s, ...tabletScreenshots?.[i] })),
     sections: p.sections && sections ? sections : p.sections,
     codeSample: p.codeSample && { ...p.codeSample, ...codeSample },
   };

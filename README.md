@@ -22,6 +22,7 @@ All user-facing text lives in `src/data/` — pages and components only render i
   - `heroShot`: which screenshot appears in the homepage hero (default 0).
   - `displayShotOrder`: optional visual order for the card and case-study lead; the screenshot gallery keeps store order.
   - `screenshots`: put images in `public/images/projects/<slug>/` and add `src`, `alt`, `caption`.
+  - `tabletScreenshots`: optional iPad listing images, shown in their own gallery and included in application metadata.
 - **CV download:** add the PDF to `public/cv/` and set `cvPath` in `site.ts` (keep it `null` until a public CV without the phone number is ready).
 
 ## Deploy (GitHub Pages)
@@ -30,16 +31,16 @@ All user-facing text lives in `src/data/` — pages and components only render i
 3. Every push to `main` runs `.github/workflows/deploy.yml`.
 4. If you use a different repo name or a custom domain, update `site` in `astro.config.mjs` (and add `base` for a project repo).
 
-## Content status (18 Nov 2026)
-- Al-Burda, FLEXI, El Madrasah and Makkah College: live on the App Store and Google Play. FLEXI keeps the App Store screenshots in its case study; Makkah College uses its current App Store screenshots.
+## Content status (updated 28 Nov 2026)
+- Al-Burda, FLEXI, El Madrasah and Makkah College: live on the App Store and Google Play. FLEXI uses the approved six-image iPhone and six-image iPad App Store sets in separate galleries; Makkah College uses its current App Store screenshots.
 - Train&Sync: Salah's own product, live on the App Store. Android is in closed testing; the case study describes only verified released features.
 - PersonaRise and RFMS: compact cards marked On TestFlight. RFMS is described as a team project because its employer attribution and Salah's detailed role have not been verified.
 - BDC approval confirmed by Salah for El Madrasah.
 - Phone number intentionally omitted. Run PageSpeed Insights on the live URL after deploying.
 
-## Verification sources and display decisions (18 Nov 2026)
+## Verification sources and display decisions (updated 28 Nov 2026)
 - [Makkah College on the App Store](https://apps.apple.com/eg/app/makkah-college/id6813632607): live iOS listing and six official listing screenshots. Its welcome screen leads the portfolio card, with courses on the right; the gallery keeps Apple's listing order.
-- [FLEXI on Google Play](https://play.google.com/store/apps/details?id=com.flexi.hr): confirms the Android release. The existing App Store screenshots remain the visual source for its case study.
+- [FLEXI on the App Store](https://apps.apple.com/eg/app/id6805243501) and [Google Play](https://play.google.com/store/apps/details?id=com.flexi.hr): confirm the store links. Salah supplied the approved App Store iPhone and iPad listing artwork on 28 Nov 2026. The galleries follow each six-image listing order; the first two iPhone images lead the card and case study. `npm run images` builds responsive variants; `node scripts/flexi-share-images.mjs` builds the versioned English and Arabic posters from the approved phone and tablet artwork while preserving the existing poster typography.
 - [Train&Sync on the App Store](https://apps.apple.com/eg/app/train-sync/id6834534014) and [its README](https://github.com/SalahYasser/training_sync): describe the released product and six listing screenshots. Android closed-testing status was supplied by Salah. Unreleased development features are excluded from the case study.
 - [RFMS repository](https://github.com/Abdullah-mamdouh/rfms-mobile): app purpose and Flutter stack; its TestFlight status was supplied by Salah. The card uses neutral team-project attribution until an exact role or employer is verified.
 - The homepage hero uses the existing App Store images for Al-Burda, El Madrasah and Train&Sync, in that fixed order. Three overlapping CSS layers keep the product screens visible; responsive image `sizes` follows their actual widths, and reduced-motion users see a static composition.

@@ -11,28 +11,32 @@ const DIR = path.join(PUBLIC, 'images/projects');
 const WIDTHS = [320, 440, 1180]; // plus the original; 1180 is only made when the source is that wide (for the lightbox)
 const VARIANT = /-\d+w\.webp$/;
 
-const manifest = {};
-for (const slug of fs.readdirSync(DIR).sort()) {
-  const dir = path.join(DIR, slug);
-  if (!fs.statSync(dir).isDirectory()) continue;
-  for (const file of fs.readdirSync(dir).sort()) {
-    if (!file.endsWith('.webp') || VARIANT.test(file) || file === 'icon.webp') continue;
-    const abs = path.join(dir, file);
-    const { width, height } = await sharp(abs).metadata();
-    const src = '/' + path.relative(PUBLIC, abs).split(path.sep).join('/');
-    const variants = [];
-    for (const w of WIDTHS) {
-      if (w >= width) continue;
-      const outName = file.replace(/\.webp$/, `-${w}w.webp`);
-      const out = path.join(dir, outName);
-      if (!fs.existsSync(out) || fs.statSync(out).mtimeMs < fs.statSync(abs).mtimeMs) {
-        await sharp(abs).resize({ width: w, kernel: 'lanczos3' }).webp({ quality: 82, effort: 6, smartSubsample: true }).toFile(out);
-      }
-      variants.push({ w, src: src.replace(/\.webp$/, `-${w}w.webp`) });
-    }
-    variants.push({ w: width, src });
-    manifest[src] = { width, height, variants };
+function* screenshots(dir) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) {
+    const abs = path.join(dir, entry.name);
+    if (entry.isDirectory()) yield* screenshots(abs);
+    else if (entry.isFile() && entry.name.endsWith('.webp') && !VARIANT.test(entry.name) && entry.name !== 'icon.webp') yield abs;
   }
+}
+
+const manifest = {};
+for (const abs of screenshots(DIR)) {
+  const dir = path.dirname(abs);
+  const file = path.basename(abs);
+  const { width, height } = await sharp(abs).metadata();
+  const src = '/' + path.relative(PUBLIC, abs).split(path.sep).join('/');
+  const variants = [];
+  for (const w of WIDTHS) {
+    if (w >= width) continue;
+    const outName = file.replace(/\.webp$/, `-${w}w.webp`);
+    const out = path.join(dir, outName);
+    if (!fs.existsSync(out) || fs.statSync(out).mtimeMs < fs.statSync(abs).mtimeMs) {
+      await sharp(abs).resize({ width: w, kernel: 'lanczos3' }).webp({ quality: 82, effort: 6, smartSubsample: true }).toFile(out);
+    }
+    variants.push({ w, src: src.replace(/\.webp$/, `-${w}w.webp`) });
+  }
+  variants.push({ w: width, src });
+  manifest[src] = { width, height, variants };
 }
 const outFile = path.join(ROOT, 'src/data/image-variants.json');
 fs.writeFileSync(outFile, JSON.stringify(manifest, null, 2) + '\n');

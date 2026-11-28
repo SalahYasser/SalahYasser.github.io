@@ -51,6 +51,8 @@ export type Project = {
   status: string;
   links: Link[];
   screenshots: Screenshot[];
+  /** Approved tablet listing images, shown in a separate strip when available. */
+  tabletScreenshots?: Screenshot[];
   /** Index of the screenshot used on the homepage hero (defaults to 0). */
   heroShot?: number;
   /** Store-listing screenshot indices for card and case-study lead images. */
@@ -254,7 +256,7 @@ export const projects: Project[] = [
     caseStudy: true,
     accent: { base: '#EB9C00', ink: '#1A1100', glow: 'rgba(235,156,0,0.2)' },
     icon: '/images/projects/flexi/icon.webp',
-    ogImage: '/og/flexi.png',
+    ogImage: '/og/flexi-2026-11.png',
     seoDescription:
       'FLEXI: a role-based Flutter HR app for Fit4Less staff, with location-verified attendance, QR check-in, leave requests and payroll. On the App Store and Google Play.',
     appCategory: 'BusinessApplication', // App Store: Business
@@ -264,10 +266,20 @@ export const projects: Project[] = [
       { label: 'View on Google Play', href: 'https://play.google.com/store/apps/details?id=com.flexi.hr', icon: 'play' },
     ],
     screenshots: [
-      { src: '/images/projects/flexi/01-dashboard.webp', alt: 'FLEXI home screen in Arabic with today’s attendance card and shortcuts to advances, leave, records and payroll.', caption: 'Home: today’s attendance and quick access to every HR service.' },
-      { src: '/images/projects/flexi/02-attendance.webp', alt: 'Attendance screen with a QR check-in button and today’s check-in and check-out status.', caption: 'Attendance: QR check-in with today’s status and history.' },
-      { src: '/images/projects/flexi/04-leave-request.webp', alt: 'Leave request form with leave type, hourly toggle, start and end dates and reason.', caption: 'Leave requests, including hourly permissions.' },
-      { src: '/images/projects/flexi/05-advances.webp', alt: 'Salary advances list showing a request pending manager approval.', caption: 'Salary advances with instalments and manager approval status.' },
+      { src: '/images/projects/flexi/01-employee-overview.webp', alt: 'FLEXI iPhone employee home with today’s attendance card and shortcuts to HR services.', caption: 'Employee overview: attendance and HR services in one place.' },
+      { src: '/images/projects/flexi/02-attendance.webp', alt: 'FLEXI iPhone attendance screen with check-in and check-out controls and today’s status.', caption: 'Attendance: check in, check out and follow today’s status.' },
+      { src: '/images/projects/flexi/03-time-off.webp', alt: 'FLEXI iPhone leave screen with request status, balances and time-off actions.', caption: 'Time off: submit a request and track its status.' },
+      { src: '/images/projects/flexi/04-payroll.webp', alt: 'FLEXI iPhone payroll screen showing payslip totals and detailed breakdown.', caption: 'Payroll: payslips and salary details at a glance.' },
+      { src: '/images/projects/flexi/05-manager-overview.webp', alt: 'FLEXI iPhone manager home showing team attendance and pending requests.', caption: 'Manager overview: team activity and requests.' },
+      { src: '/images/projects/flexi/06-approvals.webp', alt: 'FLEXI iPhone manager screen listing requests awaiting review and approval.', caption: 'Approvals: review and act on team requests.' },
+    ],
+    tabletScreenshots: [
+      { src: '/images/projects/flexi/ipad/01-employee-overview.webp', alt: 'FLEXI iPad employee home with attendance and HR shortcuts in a tablet layout.', caption: 'Employee overview on iPad.' },
+      { src: '/images/projects/flexi/ipad/02-attendance.webp', alt: 'FLEXI iPad attendance screen with check-in and check-out controls.', caption: 'Attendance on iPad.' },
+      { src: '/images/projects/flexi/ipad/03-time-off.webp', alt: 'FLEXI iPad leave screen with balances and request status.', caption: 'Time off on iPad.' },
+      { src: '/images/projects/flexi/ipad/04-payroll.webp', alt: 'FLEXI iPad payroll screen with payslip totals and a salary breakdown.', caption: 'Payroll on iPad.' },
+      { src: '/images/projects/flexi/ipad/05-manager-overview.webp', alt: 'FLEXI iPad manager home showing team attendance and requests.', caption: 'Manager overview on iPad.' },
+      { src: '/images/projects/flexi/ipad/06-approvals.webp', alt: 'FLEXI iPad manager screen for reviewing team requests.', caption: 'Approvals on iPad.' },
     ],
     sections: {
       product:

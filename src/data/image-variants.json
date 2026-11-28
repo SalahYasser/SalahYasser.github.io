@@ -269,27 +269,27 @@
       }
     ]
   },
-  "/images/projects/flexi/01-dashboard.webp": {
-    "width": 590,
-    "height": 1282,
+  "/images/projects/flexi/01-employee-overview.webp": {
+    "width": 1179,
+    "height": 2556,
     "variants": [
       {
         "w": 320,
-        "src": "/images/projects/flexi/01-dashboard-320w.webp"
+        "src": "/images/projects/flexi/01-employee-overview-320w.webp"
       },
       {
         "w": 440,
-        "src": "/images/projects/flexi/01-dashboard-440w.webp"
+        "src": "/images/projects/flexi/01-employee-overview-440w.webp"
       },
       {
-        "w": 590,
-        "src": "/images/projects/flexi/01-dashboard.webp"
+        "w": 1179,
+        "src": "/images/projects/flexi/01-employee-overview.webp"
       }
     ]
   },
   "/images/projects/flexi/02-attendance.webp": {
-    "width": 590,
-    "height": 1282,
+    "width": 1179,
+    "height": 2556,
     "variants": [
       {
         "w": 320,
@@ -300,44 +300,212 @@
         "src": "/images/projects/flexi/02-attendance-440w.webp"
       },
       {
-        "w": 590,
+        "w": 1179,
         "src": "/images/projects/flexi/02-attendance.webp"
       }
     ]
   },
-  "/images/projects/flexi/04-leave-request.webp": {
-    "width": 590,
-    "height": 1282,
+  "/images/projects/flexi/03-time-off.webp": {
+    "width": 1179,
+    "height": 2556,
     "variants": [
       {
         "w": 320,
-        "src": "/images/projects/flexi/04-leave-request-320w.webp"
+        "src": "/images/projects/flexi/03-time-off-320w.webp"
       },
       {
         "w": 440,
-        "src": "/images/projects/flexi/04-leave-request-440w.webp"
+        "src": "/images/projects/flexi/03-time-off-440w.webp"
       },
       {
-        "w": 590,
-        "src": "/images/projects/flexi/04-leave-request.webp"
+        "w": 1179,
+        "src": "/images/projects/flexi/03-time-off.webp"
       }
     ]
   },
-  "/images/projects/flexi/05-advances.webp": {
-    "width": 590,
-    "height": 1282,
+  "/images/projects/flexi/04-payroll.webp": {
+    "width": 1179,
+    "height": 2556,
     "variants": [
       {
         "w": 320,
-        "src": "/images/projects/flexi/05-advances-320w.webp"
+        "src": "/images/projects/flexi/04-payroll-320w.webp"
       },
       {
         "w": 440,
-        "src": "/images/projects/flexi/05-advances-440w.webp"
+        "src": "/images/projects/flexi/04-payroll-440w.webp"
       },
       {
-        "w": 590,
-        "src": "/images/projects/flexi/05-advances.webp"
+        "w": 1179,
+        "src": "/images/projects/flexi/04-payroll.webp"
+      }
+    ]
+  },
+  "/images/projects/flexi/05-manager-overview.webp": {
+    "width": 1179,
+    "height": 2556,
+    "variants": [
+      {
+        "w": 320,
+        "src": "/images/projects/flexi/05-manager-overview-320w.webp"
+      },
+      {
+        "w": 440,
+        "src": "/images/projects/flexi/05-manager-overview-440w.webp"
+      },
+      {
+        "w": 1179,
+        "src": "/images/projects/flexi/05-manager-overview.webp"
+      }
+    ]
+  },
+  "/images/projects/flexi/06-approvals.webp": {
+    "width": 1179,
+    "height": 2556,
+    "variants": [
+      {
+        "w": 320,
+        "src": "/images/projects/flexi/06-approvals-320w.webp"
+      },
+      {
+        "w": 440,
+        "src": "/images/projects/flexi/06-approvals-440w.webp"
+      },
+      {
+        "w": 1179,
+        "src": "/images/projects/flexi/06-approvals.webp"
+      }
+    ]
+  },
+  "/images/projects/flexi/ipad/01-employee-overview.webp": {
+    "width": 2064,
+    "height": 2752,
+    "variants": [
+      {
+        "w": 320,
+        "src": "/images/projects/flexi/ipad/01-employee-overview-320w.webp"
+      },
+      {
+        "w": 440,
+        "src": "/images/projects/flexi/ipad/01-employee-overview-440w.webp"
+      },
+      {
+        "w": 1180,
+        "src": "/images/projects/flexi/ipad/01-employee-overview-1180w.webp"
+      },
+      {
+        "w": 2064,
+        "src": "/images/projects/flexi/ipad/01-employee-overview.webp"
+      }
+    ]
+  },
+  "/images/projects/flexi/ipad/02-attendance.webp": {
+    "width": 2064,
+    "height": 2752,
+    "variants": [
+      {
+        "w": 320,
+        "src": "/images/projects/flexi/ipad/02-attendance-320w.webp"
+      },
+      {
+        "w": 440,
+        "src": "/images/projects/flexi/ipad/02-attendance-440w.webp"
+      },
+      {
+        "w": 1180,
+        "src": "/images/projects/flexi/ipad/02-attendance-1180w.webp"
+      },
+      {
+        "w": 2064,
+        "src": "/images/projects/flexi/ipad/02-attendance.webp"
+      }
+    ]
+  },
+  "/images/projects/flexi/ipad/03-time-off.webp": {
+    "width": 2064,
+    "height": 2752,
+    "variants": [
+      {
+        "w": 320,
+        "src": "/images/projects/flexi/ipad/03-time-off-320w.webp"
+      },
+      {
+        "w": 440,
+        "src": "/images/projects/flexi/ipad/03-time-off-440w.webp"
+      },
+      {
+        "w": 1180,
+        "src": "/images/projects/flexi/ipad/03-time-off-1180w.webp"
+      },
+      {
+        "w": 2064,
+        "src": "/images/projects/flexi/ipad/03-time-off.webp"
+      }
+    ]
+  },
+  "/images/projects/flexi/ipad/04-payroll.webp": {
+    "width": 2064,
+    "height": 2752,
+    "variants": [
+      {
+        "w": 320,
+        "src": "/images/projects/flexi/ipad/04-payroll-320w.webp"
+      },
+      {
+        "w": 440,
+        "src": "/images/projects/flexi/ipad/04-payroll-440w.webp"
+      },
+      {
+        "w": 1180,
+        "src": "/images/projects/flexi/ipad/04-payroll-1180w.webp"
+      },
+      {
+        "w": 2064,
+        "src": "/images/projects/flexi/ipad/04-payroll.webp"
+      }
+    ]
+  },
+  "/images/projects/flexi/ipad/05-manager-overview.webp": {
+    "width": 2064,
+    "height": 2752,
+    "variants": [
+      {
+        "w": 320,
+        "src": "/images/projects/flexi/ipad/05-manager-overview-320w.webp"
+      },
+      {
+        "w": 440,
+        "src": "/images/projects/flexi/ipad/05-manager-overview-440w.webp"
+      },
+      {
+        "w": 1180,
+        "src": "/images/projects/flexi/ipad/05-manager-overview-1180w.webp"
+      },
+      {
+        "w": 2064,
+        "src": "/images/projects/flexi/ipad/05-manager-overview.webp"
+      }
+    ]
+  },
+  "/images/projects/flexi/ipad/06-approvals.webp": {
+    "width": 2064,
+    "height": 2752,
+    "variants": [
+      {
+        "w": 320,
+        "src": "/images/projects/flexi/ipad/06-approvals-320w.webp"
+      },
+      {
+        "w": 440,
+        "src": "/images/projects/flexi/ipad/06-approvals-440w.webp"
+      },
+      {
+        "w": 1180,
+        "src": "/images/projects/flexi/ipad/06-approvals-1180w.webp"
+      },
+      {
+        "w": 2064,
+        "src": "/images/projects/flexi/ipad/06-approvals.webp"
       }
     ]
   },
