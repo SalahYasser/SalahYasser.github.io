@@ -197,6 +197,12 @@ export const projects: Project[] = [
       { src: '/images/projects/el-madrasah/07_achievements.webp', alt: 'Achievements and awards screen for a selected child.', caption: 'Achievements and awards per child.' },
       { src: '/images/projects/el-madrasah/09_schedule.webp', alt: 'Weekly class schedule screen.', caption: 'Weekly class schedule.' },
     ],
+    tabletScreenshots: [
+      { src: '/images/projects/el-madrasah/ipad/01-parent-dashboard.webp', alt: 'El Madrasah iPad parent dashboard with a child’s attendance, homework, bus tracking and quick actions.', caption: 'Parent dashboard on iPad.' },
+      { src: '/images/projects/el-madrasah/ipad/02-add-child.webp', alt: 'El Madrasah iPad form for adding a child to a parent account.', caption: 'Add a child to the parent account.' },
+      { src: '/images/projects/el-madrasah/ipad/03-notifications.webp', alt: 'El Madrasah iPad notifications list with filters and school updates.', caption: 'Notifications and school updates.' },
+      { src: '/images/projects/el-madrasah/ipad/04-teacher-notes.webp', alt: 'El Madrasah iPad teacher notes screen with a list of messages.', caption: 'Teacher notes on iPad.' },
+    ],
     sections: {
       product:
         'El Madrasah is a school platform with three audiences in one app. Parents follow their children’s day, track the school bus on a map, see grades and pay fees; students get interactive task lists, schedules and progress; teachers take attendance, manage assignments and enter grades.',

@@ -31,14 +31,15 @@ All user-facing text lives in `src/data/` — pages and components only render i
 3. Every push to `main` runs `.github/workflows/deploy.yml`.
 4. If you use a different repo name or a custom domain, update `site` in `astro.config.mjs` (and add `base` for a project repo).
 
-## Content status (updated 28 Nov 2026)
-- Al-Burda, FLEXI, El Madrasah and Makkah College: live on the App Store and Google Play. FLEXI uses the approved six-image iPhone and six-image iPad App Store sets in separate galleries; Makkah College uses its current App Store screenshots.
+## Content status (updated 29 Nov 2026)
+- Al-Burda, FLEXI, El Madrasah and Makkah College: live on the App Store and Google Play. FLEXI uses the approved six-image iPhone and six-image iPad App Store sets in separate galleries. El Madrasah uses its four public iPad App Store screenshots in a separate gallery; Makkah College uses its current App Store screenshots.
 - Train&Sync: Salah's own product, live on the App Store. Android is in closed testing; the case study describes only verified released features.
 - PersonaRise and RFMS: compact cards marked On TestFlight. RFMS is described as a team project because its employer attribution and Salah's detailed role have not been verified.
 - BDC approval confirmed by Salah for El Madrasah.
 - Phone number intentionally omitted. Run PageSpeed Insights on the live URL after deploying.
 
-## Verification sources and display decisions (updated 28 Nov 2026)
+## Verification sources and display decisions (updated 29 Nov 2026)
+- [El Madrasah on the App Store](https://apps.apple.com/eg/app/%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-el-madrasah/id6755660500): four public iPad listing screenshots, verified on 29 Nov 2026. The iPad gallery keeps Apple's order: parent dashboard, add child, notifications, teacher notes. The existing phone gallery and lead images stay in place.
 - [Makkah College on the App Store](https://apps.apple.com/eg/app/makkah-college/id6813632607): live iOS listing and six official listing screenshots. Its welcome screen leads the portfolio card, with courses on the right; the gallery keeps Apple's listing order.
 - [FLEXI on the App Store](https://apps.apple.com/eg/app/id6805243501) and [Google Play](https://play.google.com/store/apps/details?id=com.flexi.hr): confirm the store links. Salah supplied the approved App Store iPhone and iPad listing artwork on 28 Nov 2026. The galleries follow each six-image listing order; the first two iPhone images lead the card and case study. `npm run images` builds responsive variants; `node scripts/flexi-share-images.mjs` builds the versioned English and Arabic posters from the approved phone and tablet artwork while preserving the existing poster typography.
 - [Train&Sync on the App Store](https://apps.apple.com/eg/app/train-sync/id6834534014) and [its README](https://github.com/SalahYasser/training_sync): describe the released product and six listing screenshots. Android closed-testing status was supplied by Salah. Unreleased development features are excluded from the case study.

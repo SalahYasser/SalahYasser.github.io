@@ -269,6 +269,94 @@
       }
     ]
   },
+  "/images/projects/el-madrasah/ipad/01-parent-dashboard.webp": {
+    "width": 2064,
+    "height": 2752,
+    "variants": [
+      {
+        "w": 320,
+        "src": "/images/projects/el-madrasah/ipad/01-parent-dashboard-320w.webp"
+      },
+      {
+        "w": 440,
+        "src": "/images/projects/el-madrasah/ipad/01-parent-dashboard-440w.webp"
+      },
+      {
+        "w": 1180,
+        "src": "/images/projects/el-madrasah/ipad/01-parent-dashboard-1180w.webp"
+      },
+      {
+        "w": 2064,
+        "src": "/images/projects/el-madrasah/ipad/01-parent-dashboard.webp"
+      }
+    ]
+  },
+  "/images/projects/el-madrasah/ipad/02-add-child.webp": {
+    "width": 2064,
+    "height": 2752,
+    "variants": [
+      {
+        "w": 320,
+        "src": "/images/projects/el-madrasah/ipad/02-add-child-320w.webp"
+      },
+      {
+        "w": 440,
+        "src": "/images/projects/el-madrasah/ipad/02-add-child-440w.webp"
+      },
+      {
+        "w": 1180,
+        "src": "/images/projects/el-madrasah/ipad/02-add-child-1180w.webp"
+      },
+      {
+        "w": 2064,
+        "src": "/images/projects/el-madrasah/ipad/02-add-child.webp"
+      }
+    ]
+  },
+  "/images/projects/el-madrasah/ipad/03-notifications.webp": {
+    "width": 2064,
+    "height": 2752,
+    "variants": [
+      {
+        "w": 320,
+        "src": "/images/projects/el-madrasah/ipad/03-notifications-320w.webp"
+      },
+      {
+        "w": 440,
+        "src": "/images/projects/el-madrasah/ipad/03-notifications-440w.webp"
+      },
+      {
+        "w": 1180,
+        "src": "/images/projects/el-madrasah/ipad/03-notifications-1180w.webp"
+      },
+      {
+        "w": 2064,
+        "src": "/images/projects/el-madrasah/ipad/03-notifications.webp"
+      }
+    ]
+  },
+  "/images/projects/el-madrasah/ipad/04-teacher-notes.webp": {
+    "width": 2064,
+    "height": 2752,
+    "variants": [
+      {
+        "w": 320,
+        "src": "/images/projects/el-madrasah/ipad/04-teacher-notes-320w.webp"
+      },
+      {
+        "w": 440,
+        "src": "/images/projects/el-madrasah/ipad/04-teacher-notes-440w.webp"
+      },
+      {
+        "w": 1180,
+        "src": "/images/projects/el-madrasah/ipad/04-teacher-notes-1180w.webp"
+      },
+      {
+        "w": 2064,
+        "src": "/images/projects/el-madrasah/ipad/04-teacher-notes.webp"
+      }
+    ]
+  },
   "/images/projects/flexi/01-employee-overview.webp": {
     "width": 1179,
     "height": 2556,
