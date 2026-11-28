@@ -11,7 +11,7 @@ const lang = langFromPath(Astro.url.pathname);
 const { site, copy, experience, education, courses, skills, visibleProjects, caseStudies, compactProjects } = content(lang);
 
 // Keep the three featured products in a deliberate left-to-right order across both locales.
-const hero = ['al-burda', 'el-madrasah', 'train-sync']
+const hero = ['al-burda', 'train-sync', 'flexi']
   .map((slug) => caseStudies.find((p) => p.slug === slug))
   .map((p) => p?.screenshots[p.heroShot ?? 0])
   .filter((shot): shot is NonNullable<typeof shot> => Boolean(shot));
