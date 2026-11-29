@@ -24,6 +24,7 @@ All user-facing text lives in `src/data/` — pages and components only render i
   - `screenshots`: put images in `public/images/projects/<slug>/` and add `src`, `alt`, `caption`.
   - `tabletScreenshots`: optional iPad listing images, shown in their own gallery and included in application metadata.
   - `screenshotsNote`: optional per-project source/status note when artwork is not yet public on the store.
+- **Featured work order:** `featuredOrder` in `src/data/projects.ts` controls the five homepage cards and the next-project sequence in both languages. As requested on 29 Nov 2026: FLEXI, Makkah College, Train&Sync, Al-Burda, El Madrasah. The separate hero image manifest keeps its own visual composition.
 - **CV download:** add the PDF to `public/cv/` and set `cvPath` in `site.ts` (keep it `null` until a public CV without the phone number is ready).
 
 ## Deploy (GitHub Pages)

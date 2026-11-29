@@ -3,7 +3,7 @@
 // `kindLabel` is the displayed kind; `kind` itself stays the English enum the code compares against.
 // On /ar/ the secondary title shows the Latin app name (the main title is already Arabic).
 
-import { projects as projectsEn, type Project } from './projects';
+import { orderCaseStudies, projects as projectsEn, type Project } from './projects';
 
 type Text = Partial<Pick<Project, 'title' | 'nativeTitle' | 'nativeLang' | 'kindLabel' | 'platform' | 'tagline' | 'summary' | 'role' | 'technologies' | 'status' | 'seoDescription' | 'ogImage' | 'diagram' | 'screenshotsNote'>> & {
   links?: { label: string }[];
@@ -376,5 +376,5 @@ export const projects: Project[] = projectsEn.map(localize);
 
 const showPending = import.meta.env.PUBLIC_SHOW_PENDING === 'true';
 export const visibleProjects = projects.filter((p) => p.approval === 'approved' || showPending);
-export const caseStudies = visibleProjects.filter((p) => p.caseStudy && p.sections);
+export const caseStudies = orderCaseStudies(visibleProjects.filter((p) => p.caseStudy && p.sections));
 export const compactProjects = visibleProjects.filter((p) => !p.caseStudy);

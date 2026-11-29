@@ -470,8 +470,18 @@ export function projectLeadShots(p: Project, limit: number): Screenshot[] {
 
 const showPending = import.meta.env.PUBLIC_SHOW_PENDING === 'true';
 
+// One order for the featured work cards and the next-project links in both locales.
+const featuredOrder = ['flexi', 'makkah-college', 'train-sync', 'al-burda', 'el-madrasah'];
+const featuredRank = new Map(featuredOrder.map((slug, index) => [slug, index]));
+
+export function orderCaseStudies(items: Project[]): Project[] {
+  return [...items].sort((a, b) =>
+    (featuredRank.get(a.slug) ?? featuredOrder.length) -
+    (featuredRank.get(b.slug) ?? featuredOrder.length));
+}
+
 /** Projects allowed in this build. Unapproved records are filtered out of production. */
 export const visibleProjects = projects.filter((p) => p.approval === 'approved' || showPending);
-export const caseStudies = visibleProjects.filter((p) => p.caseStudy && p.sections);
+export const caseStudies = orderCaseStudies(visibleProjects.filter((p) => p.caseStudy && p.sections));
 export const compactProjects = visibleProjects.filter((p) => !p.caseStudy);
 export const isPreview = showPending;
