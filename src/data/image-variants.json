@@ -860,5 +860,137 @@
         "src": "/images/projects/train-sync/06-cycle.webp"
       }
     ]
+  },
+  "/images/projects/train-sync/ipad/01-today.webp": {
+    "width": 2064,
+    "height": 2752,
+    "variants": [
+      {
+        "w": 320,
+        "src": "/images/projects/train-sync/ipad/01-today-320w.webp"
+      },
+      {
+        "w": 440,
+        "src": "/images/projects/train-sync/ipad/01-today-440w.webp"
+      },
+      {
+        "w": 1180,
+        "src": "/images/projects/train-sync/ipad/01-today-1180w.webp"
+      },
+      {
+        "w": 2064,
+        "src": "/images/projects/train-sync/ipad/01-today.webp"
+      }
+    ]
+  },
+  "/images/projects/train-sync/ipad/02-recorded-sets.webp": {
+    "width": 2064,
+    "height": 2752,
+    "variants": [
+      {
+        "w": 320,
+        "src": "/images/projects/train-sync/ipad/02-recorded-sets-320w.webp"
+      },
+      {
+        "w": 440,
+        "src": "/images/projects/train-sync/ipad/02-recorded-sets-440w.webp"
+      },
+      {
+        "w": 1180,
+        "src": "/images/projects/train-sync/ipad/02-recorded-sets-1180w.webp"
+      },
+      {
+        "w": 2064,
+        "src": "/images/projects/train-sync/ipad/02-recorded-sets.webp"
+      }
+    ]
+  },
+  "/images/projects/train-sync/ipad/03-workout-comparison.webp": {
+    "width": 2064,
+    "height": 2752,
+    "variants": [
+      {
+        "w": 320,
+        "src": "/images/projects/train-sync/ipad/03-workout-comparison-320w.webp"
+      },
+      {
+        "w": 440,
+        "src": "/images/projects/train-sync/ipad/03-workout-comparison-440w.webp"
+      },
+      {
+        "w": 1180,
+        "src": "/images/projects/train-sync/ipad/03-workout-comparison-1180w.webp"
+      },
+      {
+        "w": 2064,
+        "src": "/images/projects/train-sync/ipad/03-workout-comparison.webp"
+      }
+    ]
+  },
+  "/images/projects/train-sync/ipad/04-routine-builder.webp": {
+    "width": 2064,
+    "height": 2752,
+    "variants": [
+      {
+        "w": 320,
+        "src": "/images/projects/train-sync/ipad/04-routine-builder-320w.webp"
+      },
+      {
+        "w": 440,
+        "src": "/images/projects/train-sync/ipad/04-routine-builder-440w.webp"
+      },
+      {
+        "w": 1180,
+        "src": "/images/projects/train-sync/ipad/04-routine-builder-1180w.webp"
+      },
+      {
+        "w": 2064,
+        "src": "/images/projects/train-sync/ipad/04-routine-builder.webp"
+      }
+    ]
+  },
+  "/images/projects/train-sync/ipad/05-exercise-library.webp": {
+    "width": 2064,
+    "height": 2752,
+    "variants": [
+      {
+        "w": 320,
+        "src": "/images/projects/train-sync/ipad/05-exercise-library-320w.webp"
+      },
+      {
+        "w": 440,
+        "src": "/images/projects/train-sync/ipad/05-exercise-library-440w.webp"
+      },
+      {
+        "w": 1180,
+        "src": "/images/projects/train-sync/ipad/05-exercise-library-1180w.webp"
+      },
+      {
+        "w": 2064,
+        "src": "/images/projects/train-sync/ipad/05-exercise-library.webp"
+      }
+    ]
+  },
+  "/images/projects/train-sync/ipad/06-training-day-plan.webp": {
+    "width": 2064,
+    "height": 2752,
+    "variants": [
+      {
+        "w": 320,
+        "src": "/images/projects/train-sync/ipad/06-training-day-plan-320w.webp"
+      },
+      {
+        "w": 440,
+        "src": "/images/projects/train-sync/ipad/06-training-day-plan-440w.webp"
+      },
+      {
+        "w": 1180,
+        "src": "/images/projects/train-sync/ipad/06-training-day-plan-1180w.webp"
+      },
+      {
+        "w": 2064,
+        "src": "/images/projects/train-sync/ipad/06-training-day-plan.webp"
+      }
+    ]
   }
 }

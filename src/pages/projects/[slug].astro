@@ -141,7 +141,7 @@ const breadcrumbLd = {
         heading={t.tabletScreenshotsHeading}
         ariaLabel={fill(t.deviceGalleryAria, { project: p.title, device: 'iPad' })}
         enlarge={(caption) => fill(t.enlarge, { caption })} />}
-      <p class="container src-note">{t.screenshotsNote}</p>
+      <p class="container src-note">{p.screenshotsNote ?? t.screenshotsNote}</p>
     </section>
 
     <div class="container body">

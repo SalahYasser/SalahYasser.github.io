@@ -51,8 +51,10 @@ export type Project = {
   status: string;
   links: Link[];
   screenshots: Screenshot[];
-  /** Approved tablet listing images, shown in a separate strip when available. */
+  /** Tablet listing artwork, shown in a separate strip when available. */
   tabletScreenshots?: Screenshot[];
+  /** Per-project gallery source note when a listing set is still under review. */
+  screenshotsNote?: string;
   /** Index of the screenshot used on the homepage hero (defaults to 0). */
   heroShot?: number;
   /** Store-listing screenshot indices for card and case-study lead images. */
@@ -418,6 +420,15 @@ export const projects: Project[] = [
       { src: '/images/projects/train-sync/05-library.webp', alt: 'Exercise library in the Train&Sync app.', caption: 'Explore the exercise library.' },
       { src: '/images/projects/train-sync/06-cycle.webp', alt: 'Repeating training-cycle setup in Train&Sync.', caption: 'Plan a repeating training cycle.' },
     ],
+    tabletScreenshots: [
+      { src: '/images/projects/train-sync/ipad/01-today.webp', alt: 'Train&Sync iPad Today screen with the next workout and today’s exercises.', caption: 'See your next workout on iPad.' },
+      { src: '/images/projects/train-sync/ipad/02-recorded-sets.webp', alt: 'Train&Sync iPad workout history with recorded sets, repetitions and weights.', caption: 'Review the sets, reps and weights you logged.' },
+      { src: '/images/projects/train-sync/ipad/03-workout-comparison.webp', alt: 'Train&Sync iPad activity view comparing the latest workout session with the previous one.', caption: 'Compare your latest workout with the previous one.' },
+      { src: '/images/projects/train-sync/ipad/04-routine-builder.webp', alt: 'Train&Sync iPad routine builder with exercises, sets and repetitions.', caption: 'Build a routine with your exercises and sets.' },
+      { src: '/images/projects/train-sync/ipad/05-exercise-library.webp', alt: 'Train&Sync iPad exercise library with muscle and equipment filters.', caption: 'Find exercises by muscle group or equipment.' },
+      { src: '/images/projects/train-sync/ipad/06-training-day-plan.webp', alt: 'Train&Sync iPad training plan with workout and rest days arranged in a cycle.', caption: 'Put workout and rest days in order.' },
+    ],
+    screenshotsNote: 'iPhone screenshots are from the public App Store listing. The iPad artwork has been submitted to Apple and is awaiting review.',
     seoDescription: 'Train&Sync is Salah Yasser’s Flutter workout planner and log for routines, sets, rest timing and progress. Live on the App Store.',
     appCategory: 'Health & Fitness',
     sections: {

@@ -5,7 +5,7 @@
 
 import { projects as projectsEn, type Project } from './projects';
 
-type Text = Partial<Pick<Project, 'title' | 'nativeTitle' | 'nativeLang' | 'kindLabel' | 'platform' | 'tagline' | 'summary' | 'role' | 'technologies' | 'status' | 'seoDescription' | 'ogImage' | 'diagram'>> & {
+type Text = Partial<Pick<Project, 'title' | 'nativeTitle' | 'nativeLang' | 'kindLabel' | 'platform' | 'tagline' | 'summary' | 'role' | 'technologies' | 'status' | 'seoDescription' | 'ogImage' | 'diagram' | 'screenshotsNote'>> & {
   links?: { label: string }[];
   screenshots?: { alt: string; caption: string }[];
   tabletScreenshots?: { alt: string; caption: string }[];
@@ -323,6 +323,15 @@ const ar: Record<string, Text> = {
       { alt: 'مكتبة التمارين في Train&Sync.', caption: 'استكشف مكتبة التمارين.' },
       { alt: 'إعداد دورة تدريبية متكررة في Train&Sync.', caption: 'خطّط لدورة تدريبية متكررة.' },
     ],
+    tabletScreenshots: [
+      { alt: 'شاشة اليوم في Train&Sync على iPad تعرض التمرين التالي وتمارين اليوم.', caption: 'شاهد تمرينك القادم على iPad.' },
+      { alt: 'سجل التمارين على iPad يعرض المجموعات والتكرارات والأوزان المسجلة.', caption: 'راجع المجموعات والتكرارات والأوزان المسجلة.' },
+      { alt: 'شاشة النشاط على iPad تقارن جلسة التمرين الأخيرة بالجلسة السابقة.', caption: 'قارن تمرينك الأخير بالتمرين السابق.' },
+      { alt: 'منشئ الروتين على iPad يعرض التمارين والمجموعات والتكرارات.', caption: 'أنشئ روتينًا يضم تمارينك ومجموعاتك.' },
+      { alt: 'مكتبة التمارين على iPad مع مرشحات العضلات والمعدات.', caption: 'ابحث عن التمارين حسب العضلة أو المعدات.' },
+      { alt: 'خطة التدريب على iPad ترتب أيام التمرين والراحة في دورة متكررة.', caption: 'رتّب أيام التمرين والراحة.' },
+    ],
+    screenshotsNote: 'صور iPhone من صفحة التطبيق العامة على App Store. صور iPad قُدمت إلى Apple وما زالت قيد المراجعة.',
     sections: {
       product: 'يجمع Train&Sync تخطيط التمرين وسجلات التدريب في تطبيق واحد. يمكنك بناء روتين، واتباع جدول أسبوعي أو دورة متكررة، وتسجيل المجموعات وتمارين الكارديو، ومراجعة الجلسات المكتملة. الواجهة متاحة بالعربية والإنجليزية.',
       roleDetail: 'أنشأت Train&Sync كمنتجي الخاص، وبنيت تطبيق Flutter حتى إطلاق نسخة iOS. شمل عملي مسار التدريب، والسجلات المحلية، والواجهة ثنائية اللغة، والنشر على App Store.',
