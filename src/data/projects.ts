@@ -410,7 +410,7 @@ export const projects: Project[] = [
     accent: { base: '#D9A8EC', ink: '#231326', glow: 'rgba(176,102,183,0.25)' },
     icon: '/images/projects/train-sync/icon.webp',
     ogImage: '/og/train-sync.png',
-    status: 'Live on the App Store · Android in closed testing',
+    status: 'Live on iPhone & iPad · Android in closed testing',
     links: [{ label: 'View on the App Store', href: 'https://apps.apple.com/eg/app/train-sync/id6834534014', icon: 'apple' }],
     screenshots: [
       { src: '/images/projects/train-sync/01-today.webp', alt: 'Train&Sync Today screen showing the next scheduled workout.', caption: 'Today: your next workout is ready to start.' },
@@ -428,8 +428,8 @@ export const projects: Project[] = [
       { src: '/images/projects/train-sync/ipad/05-exercise-library.webp', alt: 'Train&Sync iPad exercise library with muscle and equipment filters.', caption: 'Find exercises by muscle group or equipment.' },
       { src: '/images/projects/train-sync/ipad/06-training-day-plan.webp', alt: 'Train&Sync iPad training plan with workout and rest days arranged in a cycle.', caption: 'Put workout and rest days in order.' },
     ],
-    screenshotsNote: 'iPhone screenshots are from the public App Store listing. The iPad artwork has been submitted to Apple and is awaiting review.',
-    seoDescription: 'Train&Sync is Salah Yasser’s Flutter workout planner and log for routines, sets, rest timing and progress. Live on the App Store.',
+    screenshotsNote: 'iPhone and iPad screenshots from the app’s public App Store listing.',
+    seoDescription: 'Train&Sync is Salah Yasser’s Flutter workout planner and log for routines, sets, rest timing and progress. Live on the App Store for iPhone and iPad.',
     appCategory: 'Health & Fitness',
     sections: {
       product: 'Train&Sync brings workout planning and training records together in one app. You can build routines, follow a weekly schedule or repeating cycle, log strength sets and cardio, and review completed sessions. It supports Arabic and English.',
@@ -441,7 +441,7 @@ export const projects: Project[] = [
         { title: 'Keep records portable', body: 'Training records are saved on the device, with an exportable backup that the user can keep.' },
       ],
       implemented: ['Weekly schedules and repeating training cycles', 'Personal routines and exercise library', 'Strength sets and cardio logging', 'Rest timer between sets', 'Workout history and session comparison', 'Local records and backup export', 'Arabic and English interface'],
-      result: 'Available on the App Store for iPhone. The Android version is in closed testing.',
+      result: 'Available on the App Store for iPhone and iPad. The Android version is in closed testing.',
     },
   },
   {
