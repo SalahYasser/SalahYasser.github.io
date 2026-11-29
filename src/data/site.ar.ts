@@ -250,6 +250,7 @@ export const skills: typeof skillsEn = [
     group: 'الموبايل',
     items: [
       'Flutter',
+      'React Native',
       'Dart',
       'تسليم تطبيقات iOS وAndroid',
       'ودجت شاشة القفل بـ WidgetKit',

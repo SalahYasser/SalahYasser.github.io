@@ -340,7 +340,7 @@ export const courses = [
 export const skills = [
   {
     group: 'Mobile',
-    items: ['Flutter', 'Dart', 'iOS & Android delivery', 'WidgetKit lock-screen widgets', 'Arabic RTL interfaces'],
+    items: ['Flutter', 'React Native', 'Dart', 'iOS & Android delivery', 'WidgetKit lock-screen widgets', 'Arabic RTL interfaces'],
   },
   {
     group: 'Architecture & state',
