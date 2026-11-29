@@ -1,17 +1,16 @@
 // Rebuild the bilingual homepage share posters from the original App Store images.
 // The old posters supply the approved typography; only their phone area is replaced.
 import sharp from 'sharp';
+import fs from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const publicDir = path.join(root, 'public');
 const size = { width: 1200, height: 630 };
-const screens = {
-  burda: path.join(publicDir, 'images/projects/al-burda/03_reader.webp'),
-  madrasah: path.join(publicDir, 'images/projects/el-madrasah/01_parent_dashboard.webp'),
-  trainSync: path.join(publicDir, 'images/projects/train-sync/01-today.webp'),
-};
+const featuredHero = JSON.parse(await fs.readFile(path.join(root, 'src/data/featured-hero.json'), 'utf8'));
+if (featuredHero.length !== 3) throw new Error('The homepage share poster requires exactly three featured products.');
+const screens = featuredHero.map(({ src }) => path.join(publicDir, src.replace(/^\//, '')));
 
 function backgroundPatch(locale) {
   const pixels = Buffer.alloc(size.width * size.height * 4);
@@ -48,17 +47,15 @@ async function tile(src, width, rotation) {
 async function render(locale) {
   const arabic = locale === 'ar';
   const base = path.join(publicDir, arabic ? 'og/ar/home.png' : 'og.png');
-  const output = path.join(publicDir, arabic ? 'og/ar/home-2026-11.png' : 'og/home-2026-11.png');
-  const positions = arabic
-    ? { burda: [24, 101], madrasah: [156, 83], trainSync: [270, 100] }
-    : { burda: [705, 101], madrasah: [859, 83], trainSync: [975, 100] };
+  const output = path.join(publicDir, arabic ? 'og/ar/home-2026-11-29.png' : 'og/home-2026-11-29.png');
+  const positions = arabic ? [[24, 101], [156, 83], [270, 100]] : [[705, 101], [859, 83], [975, 100]];
   const layers = [
     { input: backgroundPatch(locale), raw: { width: size.width, height: size.height, channels: 4 }, left: 0, top: 0 },
   ];
   // The outer screens frame the central product, matching the live homepage composition.
-  for (const [name, width, rotation] of [['burda', 185, -7], ['trainSync', 185, 7], ['madrasah', 195, 0]]) {
-    const [left, top] = positions[name];
-    layers.push({ input: await tile(screens[name], width, rotation), left, top });
+  for (const [index, width, rotation] of [[0, 185, -7], [2, 185, 7], [1, 195, 0]]) {
+    const [left, top] = positions[index];
+    layers.push({ input: await tile(screens[index], width, rotation), left, top });
   }
   await sharp(base).ensureAlpha().composite(layers).png({ compressionLevel: 9 }).toFile(output);
   console.log(path.relative(root, output));

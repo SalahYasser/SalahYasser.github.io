@@ -5,16 +5,18 @@ import CompactCard from '../components/CompactCard.astro';
 import Icon from '../components/Icon.astro';
 import { responsive, shotSizes } from '../lib/images';
 import { content, langFromPath, localePath, mailto, fill as fillTemplate } from '../lib/i18n';
+import featuredHero from '../data/featured-hero.json';
 
 // Also rendered at /ar/ (src/pages/ar/index.astro); the locale comes from the URL.
 const lang = langFromPath(Astro.url.pathname);
 const { site, copy, experience, education, courses, skills, visibleProjects, caseStudies, compactProjects } = content(lang);
 
-// Keep the three featured products in a deliberate left-to-right order across both locales.
-const hero = ['al-burda', 'train-sync', 'flexi']
-  .map((slug) => caseStudies.find((p) => p.slug === slug))
-  .map((p) => p?.screenshots[p.heroShot ?? 0])
-  .filter((shot): shot is NonNullable<typeof shot> => Boolean(shot));
+// The share posters read this same manifest, so both previews retain the hero's order and screens.
+const hero = featuredHero.map(({ slug, src }) => {
+  const shot = caseStudies.find((p) => p.slug === slug)?.screenshots.find((s) => s.src === src);
+  if (!shot) throw new Error(`Missing homepage hero screenshot for ${slug}: ${src}`);
+  return shot;
+});
 const shipped = visibleProjects.filter((p) => p.links.some((link) => /^(https:\/\/apps\.apple\.com|https:\/\/play\.google\.com)/.test(link.href))).length;
 const h = copy.hero;
 const w = copy.work;

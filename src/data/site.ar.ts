@@ -12,7 +12,7 @@ export const site: typeof siteEn = {
   location: 'القاهرة، مصر',
   photo: { ...siteEn.photo, alt: 'صلاح ياسر' },
   /** Arabic homepage share image with the three featured products. */
-  shareImage: '/og/ar/home-2026-11.png',
+  shareImage: '/og/ar/home-2026-11-29.png',
   /** Homepage meta description. */
   description: 'صلاح ياسر، مطوّر Flutter في القاهرة، يبني تطبيقات iOS وAndroid من المتطلبات حتى الإطلاق، وله تطبيقات منشورة على App Store وGoogle Play.',
   locality: 'القاهرة',
@@ -22,7 +22,7 @@ export const copy: typeof copyEn = {
   skipToContent: 'انتقل إلى المحتوى',
   primaryNavLabel: 'القائمة الرئيسية',
   homeLabelSuffix: '، الصفحة الرئيسية',
-  ogImageAlt: 'صلاح ياسر، مطوّر Flutter، مع شاشات من البُردة والمدرسة وTrain&Sync.',
+  ogImageAlt: 'صلاح ياسر، مطوّر Flutter، مع شاشات من البُردة وTrain&Sync وFLEXI.',
   previewBanner: 'نسخة معاينة · تتضمن مشاريع ما زالت بانتظار تأكيد صلاح أو موافقة جهة العمل',
   nav: [
     { label: 'الأعمال', href: '/ar/#work' },

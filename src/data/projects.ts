@@ -56,7 +56,6 @@ export type Project = {
   /** Per-project gallery source note when a listing set is still under review. */
   screenshotsNote?: string;
   /** Index of the screenshot used on the homepage hero (defaults to 0). */
-  heroShot?: number;
   /** Store-listing screenshot indices for card and case-study lead images. */
   displayShotOrder?: number[];
   sections?: {
@@ -100,7 +99,6 @@ export const projects: Project[] = [
     seoDescription:
       'Al-Burda: a calm, fully offline Arabic Flutter app for reading and listening to the Burda, with an iOS lock-screen widget. On the App Store & Google Play.',
     appCategory: 'ReferenceApplication', // App Store: Books / Reference
-    heroShot: 2,
     status: 'Live on the App Store & Google Play',
     links: [
       { label: 'View on the App Store', href: 'https://apps.apple.com/eg/app/id6784274940', icon: 'apple' },
@@ -379,7 +377,6 @@ export const projects: Project[] = [
       { src: '/images/projects/makkah-college/05-faculty.webp', alt: 'Faculty view from the Makkah College App Store listing.', caption: 'Faculty tools and academic follow-up.' },
       { src: '/images/projects/makkah-college/06-welcome.webp', alt: 'Makkah College welcome screen with the college crest and language selection.', caption: 'Welcome and language selection.' },
     ],
-    heroShot: 0,
     displayShotOrder: [5, 1, 0],
     seoDescription: 'Makkah College: a React Native portal for students and faculty to access academic services. On the App Store and Google Play.',
     appCategory: 'EducationalApplication',
