@@ -170,7 +170,7 @@ export const copy = {
     titleBefore: 'A bit',
     titleSerif: 'about me.',
     body:
-      'I’m Salah, a Flutter developer based in Cairo with 2+ years of experience and a B.Sc. in Computer Science. At BDC Business Services I build production apps including El Madrasah and Makkah College, and as a freelancer I take client apps from requirements to release. I care about clean architecture, apps that keep working offline, and smooth releases on iOS and Android.',
+      'I’m Salah, a Flutter developer based in Cairo with 2+ years of experience and a B.Sc. in Computer Science. At BDC Business Services I built production apps including El Madrasah and Makkah College, and as a freelancer I take client apps from requirements to release. I care about clean architecture, apps that keep working offline, and smooth releases on iOS and Android.',
   },
   experience: {
     eyebrow: 'Experience',
@@ -298,13 +298,13 @@ export const experience = [
     role: 'Flutter Developer',
     org: 'BDC Business Services',
     place: 'Cairo, Egypt',
-    period: 'Nov 2025 – Present',
-    current: true,
+    period: 'Nov 2025 – Nov 2026',
+    current: false,
     points: [
-      'Builds mobile apps for education, HR and AI products, shipped through the App Store, Google Play and TestFlight.',
-      'Owns iOS provisioning, signing and distribution workflows for the team’s releases.',
-      'Works with Clean Architecture and Bloc on large, multi-role applications with REST API integration and offline-first caching.',
-      'Builds reusable widgets and a shared theming system to keep screens consistent across features.',
+      'Built mobile apps for education, HR and AI products, shipped through the App Store, Google Play and TestFlight.',
+      'Owned iOS provisioning, signing and distribution workflows for the team’s releases.',
+      'Worked with Clean Architecture and Bloc on large, multi-role applications with REST API integration and offline-first caching.',
+      'Built reusable widgets and a shared theming system to keep screens consistent across features.',
     ],
   },
   {
