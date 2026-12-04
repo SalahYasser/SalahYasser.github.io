@@ -310,7 +310,8 @@ export const experience = [
   {
     role: 'Freelance Flutter Developer',
     org: 'Client projects',
-    period: 'Oct 2024 – Sep 2025',
+    period: 'Sep 2024 – Present',
+    current: true,
     points: [
       'Built client apps from scratch as a solo developer, from the client’s requirements to release.',
       'Owned architecture, UI and APIs for client apps, including Al-Burda and FLEXI. Both are live on the App Store and Google Play.',

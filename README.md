@@ -34,6 +34,8 @@ All user-facing text lives in `src/data/` — pages and components only render i
 4. If you use a different repo name or a custom domain, update `site` in `astro.config.mjs` (and add `base` for a project repo).
 
 ## Content status (updated 29 Nov 2026)
+
+- Freelance experience dates match Salah's current LinkedIn profile: September 2024 to present in both site languages. The timeline marks this role as current; the Vodafone contract remains LinkedIn-only by Salah's request (4 Dec 2026).
 - Al-Burda, FLEXI, El Madrasah and Makkah College: live on the App Store and Google Play. FLEXI uses the approved six-image iPhone and six-image iPad App Store sets in separate galleries. El Madrasah uses its four public iPad App Store screenshots in a separate gallery; Makkah College uses its current App Store screenshots.
 - Train&Sync: Salah's own product, live on the App Store for iPhone and iPad. Salah supplied its Google Play production URL on 29 Nov 2026 and asked to publish it; the URL returned HTTP 404 from this environment when checked on that date, so public reachability still needs confirmation. Its six English iPad listing images were supplied by Salah on 29 Nov 2026 and are now public after Apple approved the iPad release. The case study describes only verified released features.
 - PersonaRise and RFMS: compact cards marked On TestFlight. RFMS is described as a team project because its employer attribution and Salah's detailed role have not been verified.

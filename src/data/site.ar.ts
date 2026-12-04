@@ -219,7 +219,8 @@ export const experience: typeof experienceEn = [
   {
     role: 'مطوّر Flutter مستقل',
     org: 'مشاريع لعملاء',
-    period: 'أكتوبر 2024 – سبتمبر 2025',
+    period: 'سبتمبر 2024 – حتى الآن',
+    current: true,
     points: [
       'بنيت تطبيقات لعملاء من الصفر بمفردي، من متطلبات العميل حتى الإطلاق.',
       // \u00a0 (no-break space) keeps each bracketed store name on one line: a line break inside Latin text in brackets scrambles the brackets in RTL.
