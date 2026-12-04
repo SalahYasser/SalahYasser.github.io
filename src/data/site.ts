@@ -15,12 +15,12 @@ export const site = {
   },
   // Path under /public to the downloadable CV. Set to null to hide every CV button.
   cvPath: '/cv/Salah-Yasser-Flutter-Developer-CV.pdf' as string | null,
-  /** Profile photo (About section + Person JSON-LD `image`). Pre-sized WebP files in /public/images/about. */
+  /** Profile photo (About section + Person JSON-LD `image`). Full-resolution source plus responsive WebP variants. */
   photo: {
     src: '/images/about/salah-yasser.webp',
-    width: 460,
-    height: 460,
-    srcset: '/images/about/salah-yasser-240w.webp 240w, /images/about/salah-yasser-360w.webp 360w, /images/about/salah-yasser.webp 460w',
+    width: 2508,
+    height: 2508,
+    srcset: '/images/about/salah-yasser-240w.webp 240w, /images/about/salah-yasser-360w.webp 360w, /images/about/salah-yasser-460w.webp 460w, /images/about/salah-yasser-640w.webp 640w, /images/about/salah-yasser-960w.webp 960w, /images/about/salah-yasser.webp 2508w',
     alt: 'Salah Yasser',
   },
   /** Default 1200×630 share image (og:image) for pages without their own. */
