@@ -189,7 +189,7 @@ const faqLd = {
                   </div>
                   {e.period && <p class="period">{e.period}</p>}
                 </div>
-                <ul>{e.points.map((pt) => <li>{pt}</li>)}</ul>
+                {e.points.length > 0 && <ul>{e.points.map((pt) => <li>{pt}</li>)}</ul>}
               </li>
             ))}
           </ol>

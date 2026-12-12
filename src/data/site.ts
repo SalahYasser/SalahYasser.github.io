@@ -295,6 +295,13 @@ export const copy = {
 
 export const experience = [
   {
+    role: 'Project Manager',
+    org: 'Vodafone',
+    period: 'Dec 2026 – Present',
+    current: true,
+    points: [],
+  },
+  {
     role: 'Flutter Developer',
     org: 'BDC Business Services',
     place: 'Cairo, Egypt',

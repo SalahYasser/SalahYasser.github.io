@@ -204,6 +204,13 @@ export const copy: typeof copyEn = {
 
 export const experience: typeof experienceEn = [
   {
+    role: 'مدير مشاريع',
+    org: 'Vodafone',
+    period: 'ديسمبر 2026 – حتى الآن',
+    current: true,
+    points: [],
+  },
+  {
     role: 'مطوّر Flutter',
     org: 'BDC Business Services',
     place: 'القاهرة، مصر',
