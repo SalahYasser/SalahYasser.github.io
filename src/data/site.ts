@@ -14,7 +14,7 @@ export const site = {
     appStoreDeveloper: 'https://apps.apple.com/eg/developer/salah-yasser/id6784274942',
   },
   // Path under /public to the downloadable CV. Set to null to hide every CV button.
-  cvPath: '/cv/Salah-Yasser-Flutter-Developer-CV.pdf' as string | null,
+  cvPath: '/cv/Salah-Yasser-Flutter-Developer-CV.pdf?v=2026-12-12' as string | null,
   /** Profile photo (About section + Person JSON-LD `image`). Full-resolution source plus responsive WebP variants. */
   photo: {
     src: '/images/about/salah-yasser.webp',
@@ -310,7 +310,7 @@ export const experience = [
   {
     role: 'Freelance Flutter Developer',
     org: 'Client projects',
-    period: 'Sep 2024 – Present',
+    period: 'Oct 2024 – Present',
     current: true,
     points: [
       'Built client apps from scratch as a solo developer, from the client’s requirements to release.',

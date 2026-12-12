@@ -219,7 +219,7 @@ export const experience: typeof experienceEn = [
   {
     role: 'مطوّر Flutter مستقل',
     org: 'مشاريع لعملاء',
-    period: 'سبتمبر 2024 – حتى الآن',
+    period: 'أكتوبر 2024 – حتى الآن',
     current: true,
     points: [
       'بنيت تطبيقات لعملاء من الصفر بمفردي، من متطلبات العميل حتى الإطلاق.',
